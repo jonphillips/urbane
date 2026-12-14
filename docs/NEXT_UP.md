@@ -1,6 +1,6 @@
-# Next Up — M1 · S9 — "A Tuesday here"
+# Next Up — One syncEngineAvailable, CloudSyncKit's
 
-**Slices:** M1 · S9
-**Briefs:** docs/milestones/M1-browse.md §S9, docs/decisions/0004-words-are-ours.md
-**Done when:** per the milestone
+**Slices:** effort `one-sync-engine-available`, then M1 · S9
+**Briefs:** [docs/efforts/one-sync-engine-available.md](efforts/one-sync-engine-available.md)
+**Done when:** per the brief
 **Owed:** see [device-passes.md](device-passes.md)
