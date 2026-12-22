@@ -4,7 +4,7 @@ Status: Ready
 Summary: Urbane's app target hasn't compiled since 2026-12-06. CloudSyncKit and `UrbaneSchema` both declare `DependencyValues.syncEngineAvailable`, and `SyncAndShareSettings.swift` imports both, so every use is ambiguous. Delete Urbane's copy and use CloudSyncKit's, which has the same values.
 
 Related: jon-platform #254 (CloudSyncKit's suspension controller) · jon-platform #318 (where it surfaced) ·
-[Efforts index](README.md)
+[Efforts index](../README.md)
 
 ## Why
 
